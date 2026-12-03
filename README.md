@@ -5,6 +5,7 @@
  Courbes de croissance bactérienne
  # objectif 
 # description 
-DO600,mesure horaire pendant 12 h)
+DO600,mesure horaire pendant 12 h
 # nom Hassaine Chaimae 
 # Licence MIT
+# Méthode : Le taux de croissance est calculé sur la phase exponentielle
